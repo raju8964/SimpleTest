@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My Website</title>
+    <meta name="description" content="A fast, responsive starter website." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/website/assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <a class="brand" href="#">MySite</a>
+        <button class="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+        <nav id="site-nav" class="site-nav" aria-label="Primary">
+          <a href="#features">Features</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#about">About</a>
+          <a href="#contact" class="btn btn-primary">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <div class="hero-content">
+            <h1>Build something great.</h1>
+            <p>Clean starter with semantic HTML, modern CSS, and light JS.</p>
+            <div class="cta">
+              <a href="#get-started" class="btn btn-primary">Get started</a>
+              <button class="btn btn-ghost" id="toggle-theme" aria-pressed="false">Toggle theme</button>
+            </div>
+          </div>
+          <div class="hero-art" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <section id="features" class="section">
+        <div class="container grid-3">
+          <article class="card">
+            <h3>Fast</h3>
+            <p>No frameworks needed. Just HTML, CSS, and a dash of JS.</p>
+          </article>
+          <article class="card">
+            <h3>Responsive</h3>
+            <p>Mobile-first layout that scales beautifully to any screen.</p>
+          </article>
+          <article class="card">
+            <h3>Accessible</h3>
+            <p>Focusable controls, proper landmarks, and aria attributes.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="pricing" class="section alt">
+        <div class="container">
+          <h2>Simple pricing</h2>
+          <div class="pricing">
+            <div class="price-card">
+              <h3>Starter</h3>
+              <p class="price">$0</p>
+              <ul>
+                <li>Basic components</li>
+                <li>Community support</li>
+              </ul>
+              <a href="#" class="btn btn-primary">Choose</a>
+            </div>
+            <div class="price-card highlight">
+              <h3>Pro</h3>
+              <p class="price">$12</p>
+              <ul>
+                <li>Everything in Starter</li>
+                <li>Priority support</li>
+                <li>Extra components</li>
+              </ul>
+              <a href="#" class="btn btn-primary">Choose</a>
+            </div>
+            <div class="price-card">
+              <h3>Team</h3>
+              <p class="price">$29</p>
+              <ul>
+                <li>All Pro features</li>
+                <li>Team collaboration</li>
+              </ul>
+              <a href="#" class="btn btn-primary">Choose</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container">
+          <h2>About</h2>
+          <p>This starter is minimal, fast, and easy to extend.</p>
+        </div>
+      </section>
+
+      <section id="contact" class="section alt">
+        <div class="container">
+          <h2>Contact</h2>
+          <form class="contact-form" onsubmit="return false;">
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" required />
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" required />
+            </label>
+            <label class="full">
+              <span>Message</span>
+              <textarea name="message" rows="4" required></textarea>
+            </label>
+            <button type="submit" class="btn btn-primary">Send</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <small>© <span id="year"></span> MySite. All rights reserved.</small>
+      </div>
+    </footer>
+
+    <script src="/website/assets/js/main.js" defer></script>
+  </body>
+</html>
